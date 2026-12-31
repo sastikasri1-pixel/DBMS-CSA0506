@@ -1,0 +1,18 @@
+CREATE TABLE FACULTY(
+  FacNo INT PRIMARY KEY,
+  FacName VARCHAR(50),
+  Gender VARCHAR(10),
+  DOB DATE,
+  DOJ DATE,
+  Salary DECIMAL(10,2),
+  DeptNo INT
+);
+INSERT INTO FACULTY VALUES
+(101,'Ravi','Male','1985-05-12','2010-06-15',45000,10),
+(102,'Anitha','Female','1990-08-20','2015-07-10', 50000, 20),
+(103, 'Kumar', 'Male', '1982-03-15', '2008-06-01', 60000, 10),
+(104, 'Priya', 'Female', '1988-11-25', '2012-08-05', 55000, 30);
+
+SELECT*
+FROM FACULTY
+ORDER BY Salary DESC;
